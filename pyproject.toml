@@ -1,0 +1,15 @@
+[project]
+name = "finance-mcp-server"
+version = "0.1.0"
+description = "Unified finance MCP server: composes DART (structured filings/financials), Toss Securities (execution layer -- prices, orders, portfolio), and Telegram (unstructured news/analyst commentary) into a single MCP server process."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=2.0.0",
+    "python-dotenv>=1.2.2",
+    "telethon",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,21 @@
+[project]
+name = "telegram-api-mcp"
+version = "0.1.0"
+description = "An MCP server for reading messages and files from a personal Telegram account."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=2.0.0",
+    "python-dotenv>=1.2.2",
+    "telethon",
+]
+
+[project.scripts]
+telegram-api-mcp = "telegram_api_mcp:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/telegram_api_mcp"]
