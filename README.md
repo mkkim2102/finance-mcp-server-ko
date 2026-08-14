@@ -1,5 +1,7 @@
 # Finance MCP Server
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 [English version](https://github.com/mkkim2102/finance-mcp-server)
 
 LLM 에이전트를 위한 개인용 금융 리서치·실행 툴킷입니다. **DART**, **Telegram**,
