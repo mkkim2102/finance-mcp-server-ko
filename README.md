@@ -1,5 +1,7 @@
 # Finance MCP Server
 
+[English version](https://github.com/mkkim2102/finance-mcp-server)
+
 LLM 에이전트를 위한 개인용 금융 리서치·실행 툴킷입니다. **DART**, **Telegram**,
 **Toss증권**이라는 세 가지 소스를 하나로 묶은 [MCP](https://modelcontextprotocol.io)
 서버로 구현했습니다.
